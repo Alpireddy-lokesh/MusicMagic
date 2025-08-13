@@ -3,10 +3,22 @@ import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
 import { cn } from '@/lib/utils'
-import { ChevronsUpDown, Music, Heart, Search, TrendingUp, Globe, Shield } from 'lucide-react'
+import { ChevronsUpDown, Music, Heart, Search, TrendingUp, Globe, Shield, LucideIcon } from 'lucide-react'
 import Link from 'next/link'
 
-const links = [
+// Type definitions for footer items
+interface FooterItem {
+    title: string;
+    href: string;
+    icon?: LucideIcon;
+}
+
+interface FooterGroup {
+    group: string;
+    items: FooterItem[];
+}
+
+const links: FooterGroup[] = [
     {
         group: 'Explore Music',
         items: [
